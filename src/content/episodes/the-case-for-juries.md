@@ -29,6 +29,13 @@ reading:
       Chakravarti, Sonali. *Radical Enfranchisement in the Jury Room and Public Life*.
       Chicago: University of Chicago Press, 2019.
     url: https://press.uchicago.edu/ucp/books/book/chicago/R/bo42738732.html
+  - citation: >-
+      Mukherjee, Gaurav. “Private Disestablishment.” *BYU Law Review* 51 (2026).
+    url: https://digitalcommons.law.byu.edu/cgi/viewcontent.cgi?article=3661&context=lawreview
+  - citation: >-
+      Mukherjee, Gaurav. “The Political Economy of Effective Judicial Remedies.”
+      *International Journal of Constitutional Law* 21, no. 3 (2023): 921–36.
+    url: https://academic.oup.com/icon/article/21/3/921/7222536
 # When the episode is out, uncomment and fill in these lines:
 # releaseDate: 2026-12-06
 # duration: 42 min
