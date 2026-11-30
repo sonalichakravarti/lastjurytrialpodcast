@@ -14,7 +14,7 @@ description: >-
   the jury being corrupted by prejudice and the media.
 reading:
   - citation: >-
-      Karkaria, Bachi. *In Hot Blood: The Nanavati Story that Shook India*. New Delhi:
+      Karkaria, Bachi. *In Hot Blood: The Nanavati Case that Shook India*. New Delhi:
       Juggernaut Books, 2017.
     url: https://www.amazon.com/dp/B081TB3FSS
   - citation: >-
