@@ -11,6 +11,8 @@ const episodes = defineCollection({
     releaseDate: z.coerce.date().optional(),
     duration: z.string().optional(),
     audioUrl: z.string().optional(),
+    // Path to the transcript PDF in public/, e.g. /transcripts/episode-1.pdf
+    transcript: z.string().optional(),
     // Citations use *asterisks* for italics.
     reading: z.array(z.object({ citation: z.string(), url: z.string().optional() })).default([]),
   }),

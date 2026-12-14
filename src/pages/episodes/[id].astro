@@ -47,6 +47,16 @@ const { Content } = await render(ep);
       <p class="lede">{ep.data.description}</p>
       <Content />
       {
+        ep.data.transcript && (
+          <>
+            <h2>Transcript</h2>
+            <p>
+              <a href={ep.data.transcript}>Read the full transcript of this episode (PDF)</a>
+            </p>
+          </>
+        )
+      }
+      {
         ep.data.reading.length > 0 && (
           <>
             <h2>Further reading</h2>

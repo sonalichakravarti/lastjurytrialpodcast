@@ -1,6 +1,7 @@
 ---
 number: 4
 title: The Case for Juries
+transcript: /transcripts/episode-4.pdf
 description: >-
   How is the judge-centered legal system working in India today? Tremendous backlogs and
   a feeling of distance between the people and the courts are the concerns I heard most

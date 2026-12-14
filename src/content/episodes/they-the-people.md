@@ -1,6 +1,7 @@
 ---
 number: 3
 title: They, the People
+transcript: /transcripts/episode-3.pdf
 description: >-
   Even though jury trials were suspended for many nationalist leaders charged with
   political crimes, there were still moments when jurors exerted their power. One example

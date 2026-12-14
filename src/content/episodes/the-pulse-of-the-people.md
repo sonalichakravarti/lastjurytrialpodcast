@@ -1,6 +1,7 @@
 ---
 number: 1
 title: The Pulse of the People
+transcript: /transcripts/episode-1.pdf
 releaseDate: 2026-11-07
 duration: 46 min
 description: >-

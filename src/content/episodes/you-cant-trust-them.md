@@ -1,6 +1,7 @@
 ---
 number: 2
 title: You Can’t Trust Them
+transcript: /transcripts/episode-2.pdf
 releaseDate: 2026-11-07
 duration: 40 min
 description: >-
