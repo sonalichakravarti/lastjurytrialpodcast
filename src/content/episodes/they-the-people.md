@@ -2,6 +2,8 @@
 number: 3
 title: They, the People
 transcript: /transcripts/episode-3.pdf
+releaseDate: 2026-11-17
+duration: 37 min
 description: >-
   Even though jury trials were suspended for many nationalist leaders charged with
   political crimes, there were still moments when jurors exerted their power. One example
@@ -28,7 +30,4 @@ reading:
       Dasgupta, Sandipto. *Legalizing the Revolution: India and the Constitution of the
       Postcolony*. Cambridge: Cambridge University Press, 2024.
     url: https://www.cambridge.org/core/books/legalizing-the-revolution/6E2866D5D022C86CC541ADEC17EE32D7
-# When the episode is out, uncomment and fill in these lines:
-# releaseDate: 2026-11-29
-# duration: 42 min
 ---

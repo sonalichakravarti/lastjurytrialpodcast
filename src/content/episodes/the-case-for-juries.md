@@ -2,6 +2,8 @@
 number: 4
 title: The Case for Juries
 transcript: /transcripts/episode-4.pdf
+releaseDate: 2026-11-18
+duration: 41 min
 description: >-
   How is the judge-centered legal system working in India today? Tremendous backlogs and
   a feeling of distance between the people and the courts are the concerns I heard most
@@ -37,7 +39,4 @@ reading:
       Mukherjee, Gaurav. “The Political Economy of Effective Judicial Remedies.”
       *International Journal of Constitutional Law* 21, no. 3 (2023): 921–36.
     url: https://academic.oup.com/icon/article/21/3/921/7222536
-# When the episode is out, uncomment and fill in these lines:
-# releaseDate: 2026-12-06
-# duration: 42 min
 ---
