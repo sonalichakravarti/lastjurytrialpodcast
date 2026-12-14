@@ -2,7 +2,7 @@
 number: 2
 title: You Can’t Trust Them
 transcript: /transcripts/episode-2.pdf
-releaseDate: 2026-11-07
+releaseDate: 2026-11-13
 duration: 40 min
 description: >-
   If colonialism is a system of forced rule by an outside entity, why did the British

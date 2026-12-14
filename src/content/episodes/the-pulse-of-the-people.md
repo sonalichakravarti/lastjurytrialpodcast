@@ -2,7 +2,7 @@
 number: 1
 title: The Pulse of the People
 transcript: /transcripts/episode-1.pdf
-releaseDate: 2026-11-07
+releaseDate: 2026-11-13
 duration: 46 min
 description: >-
   It’s April, 1959, a respected naval commander comes back from time at sea to find out
